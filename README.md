@@ -2,83 +2,73 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero.svg" alt="Hacking Notes — security research" width="100%" /></picture>
+<img src="assets/book/hero.svg" width="100%" alt="Hacking Notes: the notebook of a security researcher" />
 
-<br />
-
-<a href="https://github.com/Hacking-Notes?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-followers-dark.svg"><img src="assets/hdr-followers.svg" height="30" alt="489 followers" /></picture></a>
-&nbsp;<a href="https://hacking-notes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-website-dark.svg"><img src="assets/hdr-website.svg" height="30" alt="Website" /></picture></a>
-&nbsp;<a href="https://hacking-notes.medium.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-blog-dark.svg"><img src="assets/hdr-blog.svg" height="30" alt="Blog" /></picture></a>
-&nbsp;<a href="https://discord.gg/r68ameNHrD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-discord-dark.svg"><img src="assets/hdr-discord.svg" height="30" alt="Discord" /></picture></a>
+<a href="https://github.com/Hacking-Notes?tab=followers"><img src="assets/book/link-followers.svg" height="30" alt="Followers" /></a>
+&nbsp;<a href="https://hacking-notes.com"><img src="assets/book/link-website.svg" height="30" alt="Website: hacking-notes.com" /></a>
+&nbsp;<a href="https://hacking-notes.medium.com/"><img src="assets/book/link-blog.svg" height="30" alt="Blog" /></a>
+&nbsp;<a href="https://discord.gg/r68ameNHrD"><img src="assets/book/link-discord.svg" height="30" alt="Discord" /></a>
 
 </div>
 
 <br />
 
-```console
-$ whoami
-Security researcher. I build offensive tooling, document red & blue
-team methodology, and disclose vulnerabilities responsibly.
+<img src="assets/book/chapter-1.svg" width="100%" alt="Chapter 1: whoami" />
 
-$ cat ~/.motto
-True power lies in the ability to see what others cannot.
-```
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills.svg" alt="Capabilities" width="100%" /></picture>
+<img src="assets/book/terminal.svg" width="100%" alt="whoami: security researcher. I build offensive tooling, document red and blue team methodology, and disclose vulnerabilities responsibly." />
 
 <br />
 
-## Featured Work
+<img src="assets/book/chapter-2.svg" width="100%" alt="Chapter 2: Featured work" />
 
 <div align="center">
 
-<a href="https://hacking-notes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/notes-dark.svg"><img src="assets/cards/notes.svg" width="49%" alt="Hacking Notes" /></picture></a>
-&nbsp;<a href="https://github.com/Hacking-Notes/Hacker-Roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/roadmap-dark.svg"><img src="assets/cards/roadmap.svg" width="49%" alt="Hacker Roadmap" /></picture></a>
+<a href="https://hacking-notes.com"><img src="assets/book/card-notes.svg" width="49%" alt="Hacking Notes: red and blue team methodology" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Hacker-Roadmap"><img src="assets/book/card-roadmap.svg" width="49%" alt="Hacker Roadmap" /></a>
 
-<a href="https://github.com/Hacking-Notes/ClickMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/clickme-dark.svg"><img src="assets/cards/clickme.svg" width="49%" alt="ClickMe" /></picture></a>
-&nbsp;<a href="https://github.com/Hacking-Notes/Burp-Suite-Obsidian-Integration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/obsidian-dark.svg"><img src="assets/cards/obsidian.svg" width="49%" alt="Burp x Obsidian" /></picture></a>
+<a href="https://github.com/Hacking-Notes/ClickMe"><img src="assets/book/card-clickme.svg" width="49%" alt="ClickMe: clickjacking framework" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Burp-Suite-Obsidian-Integration"><img src="assets/book/card-obsidian.svg" width="49%" alt="Burp Suite and Obsidian integration" /></a>
 
 </div>
 
 <br />
 
-## The Arsenal
+<img src="assets/book/chapter-3.svg" width="100%" alt="Chapter 3: The arsenal" />
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/arsenal-dark.svg"><img src="assets/arsenal.svg" width="100%" alt="The Arsenal — 10 tools" /></picture>
+<a href="https://github.com/Hacking-Notes/HR-Smuggler"><img src="assets/book/tool-hr-smuggler.svg" width="32%" alt="HR-Smuggler: finds HTTP request smuggling" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Subdomain-Takeover"><img src="assets/book/tool-subdomain-takeover.svg" width="32%" alt="Subdomain-Takeover: spots dangling subdomains" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/jwt"><img src="assets/book/tool-jwt.svg" width="32%" alt="JWT: edits and attacks JWTs" /></a>
+
+<a href="https://github.com/Hacking-Notes/lazy-js"><img src="assets/book/tool-lazy-js.svg" width="32%" alt="lazy-js: pulls lazy-loaded JS files" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Wayback-Crawler"><img src="assets/book/tool-wayback-crawler.svg" width="32%" alt="Wayback-Crawler: mines archived URLs" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Endpoint-Javascript-Explorer"><img src="assets/book/tool-endpoint-js.svg" width="32%" alt="Endpoint-JS Explorer: lists endpoints hidden in JS" /></a>
+
+<a href="https://github.com/Hacking-Notes/dcj-action"><img src="assets/book/tool-dcj-action.svg" width="32%" alt="DCJ-Action: exploit server for PoCs" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Extensions"><img src="assets/book/tool-extensions.svg" width="32%" alt="Extensions: my Chrome testing toolkit" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/Bookmarks"><img src="assets/book/tool-bookmarks.svg" width="32%" alt="Bookmarks: curated hacking bookmarks" /></a>
+
+<a href="https://github.com/Hacking-Notes/VulnScan"><img src="assets/book/tool-vulnscan.svg" width="32%" alt="VulnScan: AI-assisted site scanning" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/BSCP"><img src="assets/book/tool-bscp.svg" width="32%" alt="BSCP: Burp Suite cert exam guide" /></a>
+&nbsp;<a href="https://github.com/Hacking-Notes/CVE"><img src="assets/book/tool-cve.svg" width="32%" alt="CVE: every CVE I have disclosed" /></a>
 
 </div>
 
-<sub>
-  <a href="https://github.com/Hacking-Notes/HR-Smuggler">HR-Smuggler</a> ·
-  <a href="https://github.com/Hacking-Notes/Subdomain-Takeover">Subdomain-Takeover</a> ·
-  <a href="https://github.com/Hacking-Notes/jwt">JWT</a> ·
-  <a href="https://github.com/Hacking-Notes/lazy-js">lazy-js</a> ·
-  <a href="https://github.com/Hacking-Notes/Wayback-Crawler">Wayback-Crawler</a> ·
-  <a href="https://github.com/Hacking-Notes/Endpoint-Javascript-Explorer">Endpoint-JS Explorer</a> ·
-  <a href="https://github.com/Hacking-Notes/dcj-action">DCJ-Action</a> ·
-  <a href="https://github.com/Hacking-Notes/Extensions">Extensions</a> ·
-  <a href="https://github.com/Hacking-Notes/Bookmarks">Bookmarks</a> ·
-  <a href="https://github.com/Hacking-Notes/VulnScan">VulnScan</a> ·
-  <a href="https://github.com/Hacking-Notes/BSCP">BSCP</a> ·
-  <a href="https://github.com/Hacking-Notes/CVE">CVE</a>
-</sub>
-
-<br />
 <br />
 
-## Contributions
+<img src="assets/book/chapter-4.svg" width="100%" alt="Chapter 4: Disclosures" />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/bugbounty-dark.svg"><img src="assets/bugbounty.svg" width="100%" alt="Bug bounty — reported across sectors" /></picture>
+<a href="https://github.com/Hacking-Notes/CVE"><img src="assets/book/disclosures.svg" width="100%" alt="15 CVEs disclosed, 3 pending. Bug bounty reports filed with search engines, governments, domain providers, hotel chains and domain registrars." /></a>
 
 <br />
 
-<a href="https://github.com/Hacking-Notes/CVE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cve-dark.svg"><img src="assets/cve.svg" width="100%" alt="CVE research — 15 disclosed" /></picture></a>
+<img src="assets/book/chapter-5.svg" width="100%" alt="Chapter 5: Still writing" />
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hacking-Notes/Hacking-Notes/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Hacking-Notes/Hacking-Notes/output/snake.svg" width="100%" alt="My contribution graph, being eaten by a snake" /></picture>
 
 <br />
-<br />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer.svg" width="100%" alt="" /></picture>
+<img src="assets/book/colophon.svg" width="100%" alt="True power lies in the ability to see what others cannot." />
 
-<div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
+<div align="right"><sub><a href="#top">Back to the top</a></sub></div>
