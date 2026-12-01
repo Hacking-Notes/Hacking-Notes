@@ -1,0 +1,52 @@
+name: Refresh profile art
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  numbers:
+    name: Redraw the profile art with today's numbers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools uharfbuzz pillow
+      - run: python scripts/book.py --live
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit changed art
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/book
+          if git diff --cached --quiet; then
+            echo "Numbers unchanged"
+          else
+            git commit -m "Refresh profile numbers"
+            git push
+          fi
+
+  snake:
+    name: Draw the contribution snake
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#0b0b0b&color_dots=#ecebe5,#c9c8c1,#9a9993,#5a5a56,#1a1a1a
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f2f2ef&color_dots=#161616,#2e2e2e,#5a5a5a,#9a9a9a,#ecebe5
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
